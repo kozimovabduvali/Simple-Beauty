@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-alegreya-sans: "Alegreya Sans";
+  --font-alegreya: "Alegreya";
+
+  /* Colors */
+  --color-main: #080520;
+  --color-main-accent: #543bd5;
+  --color-main-light: #bb63ff;
+  --color-main-gray: #d9d9d9;
+  --color-main-gray-200: #c4c4c4;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply font-alegreya-sans bg-main text-white text-sm md:text-lg lg:text-2xl/[110%];
+  }
+}
+
+@utility container-base {
+  @apply w-full max-w-297.5 mx-auto px-4.5 md:px-6.25;
+}
+
+@utility pagination-gradient {
+  border-radius: 36px;
+  box-shadow: 0 3px 3px 0 #9369f9 inset;
+  backdrop-filter: blur(9px);
+
+  @apply relative;
+}
